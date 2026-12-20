@@ -1,2 +1,2 @@
-# Next.js project 
+# Next.js project. 
 Repo for nextjs projects
